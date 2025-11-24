@@ -1,0 +1,112 @@
+
+.navigation-wrapper {
+    font-family: 'Nunito', sans-serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 20px;
+    background: #000;
+    border-bottom: 1px solid #333;
+   
+}
+
+.header-image > .header-logo img{
+    height: 100%;
+    width: 200px;
+    display: flex;
+    justify-content: top right
+}
+
+.nav-center > .nav-group {
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    position: relative;
+    margin-top: 15px;
+    margin-right: 130px;
+    
+}
+
+.nav-group a {
+    color: #ffffff;
+    font-size: 1.3em;
+    text-decoration: none;
+    font-weight: 800;
+}
+
+.explore {
+    position: absolute;
+    top: -25px;
+    left: 0;
+}
+
+.explore p {
+    font-family: 'Nunito', sans-serif;
+    color: rgb(201, 177, 46);
+    font-size: 1.3em;
+    font-weight: bolder;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 8px;
+}
+
+.spark a {
+    opacity: 70%;
+    margin-left: 18px;
+}
+
+.spark i {
+    color: #cbcbcb;
+    margin-left: 4px;
+    opacity: 70%;
+}
+
+.nav-right {
+    font-size: 14px;
+    display: flex;
+    flex-wrap: wrap;    
+    gap: 20px;
+}
+
+.nav-right > .create-btn, .search-icon, .login-btn, .signup-btn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-block-start: 0.67em;
+    margin-block-end: 0.67em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+}
+
+.nav-right a{
+    font-family: 'Roboto', sans-serif;
+    color: #ebe9e9;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.5s;
+}
+
+.nav-right > .search-icon {
+    font-family: 'Roboto', sans-serif;
+    color: #ebe9e9;
+    opacity: 70%;
+    font-size: 2em;
+    transition: 0.5s;
+}
+
+.nav-right > .create-btn, .login-btn, .signup-btn {
+    font-family: 'Roboto', sans-serif;
+    background-color: #333;
+    color: #cbcbcb;
+    padding: 18px 26px;
+    outline: none;
+    border-radius: 3px;
+    font-size: 1.25em;
+}
+
+
+.create-btn > .down-arrowhead {
+    font-size: large;
+    color: rgb(56, 176, 108);
+}

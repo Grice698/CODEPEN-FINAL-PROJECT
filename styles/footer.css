@@ -1,0 +1,39 @@
+.footer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Nunito", sans-serif;
+    border-top: 1px solid #333;
+    font-size: 18px;            
+    box-sizing: border-box;
+    gap: 0;
+    padding: 0;
+
+}
+
+.footer-item {
+    width: 100vw;
+    background: #36383F;
+    padding: 16px 24px;
+    border: 1px solid #777575;
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.footer-item span {
+    font-family: "FSP DEMO - Spr Gthc ltrBlck", sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    margin-left: 2px;
+    margin-top: -7px;
+}
+
+.footer-item:hover {
+    background: #2a2a2a;
+}

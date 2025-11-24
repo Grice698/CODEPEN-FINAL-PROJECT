@@ -1,0 +1,106 @@
+
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 60px 0px 10px 40px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.left-column  {
+    max-width: 55%;
+    margin-top: -20px;
+    margin-left: 10px;
+    flex: 1;
+}
+
+.left-column > .description1 h1 {
+    font-family: "Nunito";
+    color: rgb(245, 245, 245);
+    width: 100%;
+    font-weight: lighter;
+    font-size: 44px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.left-column > .description1 h2 {
+    font-family: "Nunito";
+    color: rgb(245, 245, 245);
+    width: 100%;
+    font-weight: lighter;
+    font-size: 38px;
+    line-height: 1.2em;
+    margin-bottom: 20px;
+    opacity: 85%;
+}
+
+.left-column > .description1 span {
+    font-family: "Nunito";
+    color: rgb(245, 245, 245);
+    font-weight: bold;
+}
+
+.left-column > .buttons {
+    display: flex;
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.buttons > .sign-up-for-free button, .learn-more button {
+    font-family: "Nunito";
+    font-weight: 600;
+    font-size: 36px;
+    padding: 15px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    border: none
+}
+
+.sign-up-for-free button{
+    background-color: rgb(56, 176, 108);
+    color: rgb(15, 15, 15);
+    border: black 1px;
+}
+ 
+.learn-more button{
+    background-color: rgb(15, 15, 15);
+    color: rgb(228, 228, 228);
+    border: black 1px;
+    font-weight: bolder;
+}
+
+
+.right-column {
+    display: flex;
+    flex-direction: column;
+    margin-left: auto;
+    max-width: 45%;
+    margin-top: -20px;
+}
+
+.right-column > .description3 {
+    font-family: "Nunito", sans-serif;
+    color: rgb(228, 228, 228);
+    display: flex;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+.description3 span {
+    color: aqua;
+}
+
+.right-column > .coding-img > #coding {
+    width: 100%;
+    max-width: 580px;
+    height: auto;
+    display: block;
+    margin-top: -10px;
+    margin-right: 0;
+    border-radius: 4px;
+    box-shadow: 0px 30px 80px rgba(0, 0, 0, 0.45);
+    
+}
